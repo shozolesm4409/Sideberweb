@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframe Example</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        iframe {
+            width: 99.8%;
+            height: 725px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+
+<body>
+    <iframe id="scriptIframe"></iframe>
+
+    <script>
+        // JavaScript to dynamically set the iframe source
+        document.addEventListener('DOMContentLoaded', function () {
+            const iframe = document.getElementById('scriptIframe');
+            iframe.src = 'https://script.google.com/macros/s/AKfycbxZak4p_LonCft5LmBulR6VDZB8z-EB1uU_2KBePC4IR8zwTn2zE2-kedRgNqEvhqq0Mw/exec';
+        });
+    </script>
+</body>
+
+</html>
